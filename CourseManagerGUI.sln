@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CourseManagerGUI", "CourseManagerGUI\CourseManagerGUI.csproj", "{68D57F37-F2A6-452A-A944-E1A3CAAC11D7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68D57F37-F2A6-452A-A944-E1A3CAAC11D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68D57F37-F2A6-452A-A944-E1A3CAAC11D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68D57F37-F2A6-452A-A944-E1A3CAAC11D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68D57F37-F2A6-452A-A944-E1A3CAAC11D7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4EAE084A-F58F-4F6C-8CAE-9077BDB117DE}
+	EndGlobalSection
+EndGlobal

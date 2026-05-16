@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anas_\\Downloads\\CourseManagerGUI\\CourseManagerGUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68D57F37-F2A6-452A-A944-E1A3CAAC11D7}|CourseManagerGUI\\CourseManagerGUI.csproj|c:\\users\\anas_\\downloads\\coursemanagergui\\coursemanagergui\\coursemanagergui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D57F37-F2A6-452A-A944-E1A3CAAC11D7}|CourseManagerGUI\\CourseManagerGUI.csproj|solutionrelative:coursemanagergui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D57F37-F2A6-452A-A944-E1A3CAAC11D7}|CourseManagerGUI\\CourseManagerGUI.csproj|C:\\Users\\anas_\\Downloads\\CourseManagerGUI\\CourseManagerGUI\\coursemanagergui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D57F37-F2A6-452A-A944-E1A3CAAC11D7}|CourseManagerGUI\\CourseManagerGUI.csproj|solutionrelative:coursemanagergui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anas_\\Downloads\\CourseManagerGUI\\CourseManagerGUI\\CourseManagerGUI\\Program.cs",
+              "RelativeDocumentMoniker": "CourseManagerGUI\\Program.cs",
+              "ToolTip": "C:\\Users\\anas_\\Downloads\\CourseManagerGUI\\CourseManagerGUI\\CourseManagerGUI\\Program.cs",
+              "RelativeToolTip": "CourseManagerGUI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:45:07.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\anas_\\Downloads\\CourseManagerGUI\\CourseManagerGUI\\CourseManagerGUI\\MainForm.cs",
+              "RelativeDocumentMoniker": "CourseManagerGUI\\MainForm.cs",
+              "ToolTip": "C:\\Users\\anas_\\Downloads\\CourseManagerGUI\\CourseManagerGUI\\CourseManagerGUI\\MainForm.cs",
+              "RelativeToolTip": "CourseManagerGUI\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:44:13.17Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
